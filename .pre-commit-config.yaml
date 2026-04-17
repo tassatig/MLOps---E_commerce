@@ -1,0 +1,13 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    # Ruff version
+    rev: v0.15.0
+    hooks:
+      # Linter
+      - id: ruff-check
+        types_or: [python, pyi]
+        # args: [--fix]  # Décommente pour auto-corriger
+
+      # Formatter
+      - id: ruff-format
+        types_or: [python, pyi]
