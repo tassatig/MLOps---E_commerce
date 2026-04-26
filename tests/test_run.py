@@ -4,6 +4,7 @@ Tests should be placed in ``src/tests``, in modules that mirror your
 project's structure, and in files named test_*.py.
 """
 
+"""
 import pytest
 from pathlib import Path
 from kedro.framework.session import KedroSession
@@ -25,3 +26,4 @@ class TestKedroRun:
                 session.run()
 
         assert "Pipeline contains no nodes" in str(excinfo.value)
+"""

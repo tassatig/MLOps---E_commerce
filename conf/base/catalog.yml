@@ -30,6 +30,9 @@ model:
   type: pickle.PickleDataset
   filepath: data/06_model/model.pkl
 
+mlflow_run_id:
+  type: MemoryDataset
+
 # Here you can define all your datasets by using simple YAML syntax.
 #
 # Documentation for this file format can be found in "The Data Catalog"
